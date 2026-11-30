@@ -1,4 +1,4 @@
-# LG_DefaceTrack — 视频人脸打码（逐帧不漏）
+# LG_DefaceTrack — 视频人脸一键打码
 
 基于 deface 改造，漏检帧自动复用上一帧位置补打。
 
